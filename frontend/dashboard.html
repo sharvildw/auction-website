@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Anime Auction Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/">Anime Auction</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/products.html">Auctions</a></li>
+          <li class="nav-item"><a class="nav-link" href="/winner.html">Winners</a></li>
+        </ul>
+        <ul class="navbar-nav" id="auth-links"></ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5 pt-5">
+    <div class="row">
+      <!-- Profile -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 text-center">
+          <img src="https://via.placeholder.com/150" alt="Profile" class="rounded-circle mx-auto mb-3 border border-primary" width="100" height="100" id="profile-img">
+          <h4 id="profile-name" class="text-primary">Loading...</h4>
+          <p id="profile-email" class="text-muted mb-0">Loading...</p>
+        </div>
+      </div>
+      
+      <!-- User Activity -->
+      <div class="col-md-8">
+        <div class="card p-4">
+          <ul class="nav nav-tabs mb-4" id="dashboardTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active text-primary" id="bids-tab" data-bs-toggle="tab" data-bs-target="#bids" type="button" role="tab">My Bids</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-accent" id="wishlist-tab" data-bs-toggle="tab" data-bs-target="#wishlist" type="button" role="tab">My Wishlist</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="wins-tab" data-bs-toggle="tab" data-bs-target="#wins" type="button" role="tab">My Wins</button>
+            </li>
+          </ul>
+          
+          <div class="tab-content" id="dashboardTabsContent">
+            <!-- Bids Tab -->
+            <div class="tab-pane fade show active" id="bids" role="tabpanel">
+              <div class="row g-3" id="my-bids-container">
+                <div class="col-12 text-muted">Loading your bids...</div>
+              </div>
+            </div>
+            
+            <!-- Wishlist Tab -->
+            <div class="tab-pane fade" id="wishlist" role="tabpanel">
+              <div class="row g-3" id="my-wishlist-container">
+                <div class="col-12 text-muted">Loading your wishlist...</div>
+              </div>
+            </div>
+
+            <!-- Wins Tab -->
+            <div class="tab-pane fade" id="wins" role="tabpanel">
+              <div class="row g-3" id="my-wins-container">
+                <div class="col-12 text-muted">Loading your wins...</div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
